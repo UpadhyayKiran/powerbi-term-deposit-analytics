@@ -37,7 +37,7 @@ The analysis focuses on:
 ## Usage
 1. Clone this repository  
    ```bash
-   git clone https://github.com/<your-username>/powerbi-term-deposit-analytics.git
+   git clone https://github.com/UpadhyayKiran/powerbi-term-deposit-analytics.git
    cd powerbi-term-deposit-analytics
     ```
 
